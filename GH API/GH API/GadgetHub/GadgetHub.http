@@ -1,0 +1,6 @@
+@GadgetHub_HostAddress = http://localhost:5123
+
+GET {{GadgetHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
